@@ -1,6 +1,6 @@
 # Keep this version aligned with package.json and package-lock.json. The upstream
 # image contains browsers and their system dependencies, without runner apt work.
-FROM mcr.microsoft.com/playwright:v1.64.1-noble@sha256:47b510dd9230bf0b9bfc9b20102241e577ea7a99334ab4c3ca19f19770e9b8ea
+FROM mcr.microsoft.com/playwright:v1.65.2-noble@sha256:d25b33f3d4d72b7cdc149823ebe8ced8df5d9cd2ceb543cfc92e1bfac071d2e5
 
 WORKDIR /opt/qc-tool-browser
 COPY package.json package-lock.json ./
